@@ -1,0 +1,18 @@
+---
+title: "Becky Yiya Tseng"
+about:
+  template: jolla
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/becky-yiya-tseng
+    - icon: github
+      text: GitHub
+      href: https://github.com/beckyyts
+    - icon: envelope
+      text: Email
+      href: mailto:tyia6881@gmail.com
+---
+
+Data storyteller turning complex data into clear visuals.
+---
