@@ -1,5 +1,5 @@
 ---
-title: "Becky Yiya Tseng"
+title: "Yi Ya Becky Tseng"
 about:
   template: jolla
   links:
