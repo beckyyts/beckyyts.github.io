@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "County-level analysis of drug overdose deaths across the U.S., visualized as an interactive map.\nTools: R, D3.js\nView project"
+  },
+  {
+    "objectID": "projects.html#u.s.-drug-overdose-mortality-map",
+    "href": "projects.html#u.s.-drug-overdose-mortality-map",
+    "title": "Projects",
+    "section": "",
+    "text": "County-level analysis of drug overdose deaths across the U.S., visualized as an interactive map.\nTools: R, D3.js\nView project"
+  },
+  {
+    "objectID": "projects.html#au-campus-crime-map-20172026",
+    "href": "projects.html#au-campus-crime-map-20172026",
+    "title": "Projects",
+    "section": "AU Campus Crime Map (2017–2026)",
+    "text": "AU Campus Crime Map (2017–2026)\nInteractive map of campus crime logs at American University, built from Clery Act data. Featured in a classmate’s capstone project.\nTools: Python, interactive mapping\nView map"
+  },
+  {
+    "objectID": "projects.html#small-data-stories",
+    "href": "projects.html#small-data-stories",
+    "title": "Projects",
+    "section": "Small Data Stories",
+    "text": "Small Data Stories\nA weekly series using Taiwan open data: one question, one chart, about 300 words. First story: were there really more babies born in Dragon years?\nTools: Python (pandas, matplotlib)\nRead the series"
+  }
+]

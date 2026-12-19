@@ -1,0 +1,27 @@
+---
+title: "Projects"
+---
+
+## U.S. Drug Overdose Mortality Map
+
+County-level analysis of drug overdose deaths across the U.S., visualized as an interactive map.
+
+**Tools:** R, D3.js
+
+[View project](https://beckyyts.github.io/overdose-map/){.btn .btn-outline-primary}
+
+## AU Campus Crime Map (2017–2026)
+
+Interactive map of campus crime logs at American University, built from Clery Act data. Featured in a classmate's capstone project.
+
+**Tools:** Python, interactive mapping
+
+[View map](https://beckyyts.github.io/au-crime-analysis/){.btn .btn-outline-primary}
+
+## Small Data Stories
+
+A weekly series using Taiwan open data: one question, one chart, about 300 words. First story: were there really more babies born in Dragon years?
+
+**Tools:** Python (pandas, matplotlib)
+
+[Read the series](https://github.com/beckyyts/small-data-stories/tree/main/01_dragon_babies){.btn .btn-outline-primary}
